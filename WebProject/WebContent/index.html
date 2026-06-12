@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="ISO-8859-1">
+    <title>CareFlow Portal</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script>
+        function fun(link) {
+            window.location = link;
+        }
+    </script>
+</head>
+
+<body>
+    <div class="card-container">
+        <div class="auth-card">
+            <div class="auth-header">
+                <div class="sidebar-logo"
+                    style="margin: 0 auto 1.5rem; width: 3.5rem; height: 3.5rem; font-size: 1.75rem; border-radius: 0.75rem;">
+                    H</div>
+                <h1>CareFlow Portal</h1>
+                <p>Hospital Management & Administration System</p>
+            </div>
+
+            <div style="display: flex; flex-direction: column; gap: 1.25rem;">
+                <button class="btn btn-primary" onclick="fun('login.html')">Sign In to Dashboard</button>
+                <button class="btn btn-secondary" onclick="fun('newAssistant.html')">Register Staff Account</button>
+            </div>
+
+            <div class="auth-footer" style="margin-top: 3rem; font-size: 0.8rem; color: var(--text-muted);">
+                &copy; 2026 CareFlow Health. All rights reserved.
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>

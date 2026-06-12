@@ -1,0 +1,14 @@
+Login.class
+RetrievePatientsDID.class
+CreateDoctor.class
+RetrieveDoctor.class
+CreatePatient.class
+RetrievePatients.class
+Logout.class
+CreateAssistant.class
+RetrieveMedicine.class
+RetrieveBills.class
+GetConnection.class
+DashboardData.class
+Discharge.class
+CreateMedicine.class

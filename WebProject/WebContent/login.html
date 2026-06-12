@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="ISO-8859-1">
+<title>Sign In - CareFlow</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="card-container">
+    <div class="auth-card">
+        <div class="auth-header">
+            <h1>Staff Sign In</h1>
+            <p>Enter your credentials to access the portal</p>
+        </div>
+        
+        <form id="form" action="Login" method="POST">
+            <div class="form-group">
+                <label class="form-label">Email Address</label>
+                <input type="text" name="email" placeholder="name@hospital.com" required>
+            </div>
+            
+            <div class="form-group">
+                <label class="form-label">Password</label>
+                <input type="password" name="pwd" placeholder="Enter password" required>
+            </div>
+            
+            <button class="btn btn-primary" type="submit">Sign In</button>
+        </form>
+        
+        <div class="auth-footer">
+            Don't have an account? <a href="newAssistant.html">Register</a>
+        </div>
+    </div>
+</div>
+</body>
+</html>

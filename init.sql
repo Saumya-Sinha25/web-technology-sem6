@@ -1,0 +1,56 @@
+CREATE DATABASE IF NOT EXISTS hospital;
+USE hospital;
+
+CREATE TABLE IF NOT EXISTS assistant (
+    aid INT AUTO_INCREMENT PRIMARY KEY,
+    name VARCHAR(100) NOT NULL,
+    email VARCHAR(100) NOT NULL UNIQUE,
+    phone VARCHAR(20) NOT NULL,
+    joindate DATE NOT NULL,
+    password VARCHAR(100) NOT NULL
+);
+
+CREATE TABLE IF NOT EXISTS doctor (
+    did INT AUTO_INCREMENT PRIMARY KEY,
+    name VARCHAR(100) NOT NULL,
+    email VARCHAR(100) NOT NULL,
+    phone VARCHAR(20) NOT NULL,
+    age INT NOT NULL,
+    joindate DATE NOT NULL,
+    salary BIGINT NOT NULL,
+    specialist VARCHAR(100) NOT NULL,
+    patients VARCHAR(1000) NOT NULL DEFAULT '-1'
+);
+
+CREATE TABLE IF NOT EXISTS patient (
+    pid INT AUTO_INCREMENT PRIMARY KEY,
+    name VARCHAR(100) NOT NULL,
+    email VARCHAR(100) NOT NULL,
+    phone VARCHAR(20) NOT NULL,
+    age INT NOT NULL,
+    gender VARCHAR(20) NOT NULL,
+    blood VARCHAR(10) NOT NULL,
+    symptom VARCHAR(255) NOT NULL,
+    disease VARCHAR(255) NOT NULL,
+    doctor VARCHAR(50) NOT NULL,
+    visited DATE NOT NULL
+);
+
+CREATE TABLE IF NOT EXISTS medicine (
+    mid INT AUTO_INCREMENT PRIMARY KEY,
+    name VARCHAR(100) NOT NULL,
+    price VARCHAR(50) NOT NULL,
+    count VARCHAR(50) NOT NULL
+);
+
+CREATE TABLE IF NOT EXISTS billing (
+    bill_id INT AUTO_INCREMENT PRIMARY KEY,
+    pid INT NOT NULL,
+    patient_name VARCHAR(100) NOT NULL,
+    doctor_name VARCHAR(100) NOT NULL,
+    days_admitted INT NOT NULL,
+    day_cost DOUBLE NOT NULL,
+    medicine_costs DOUBLE NOT NULL,
+    total_amount DOUBLE NOT NULL,
+    discharge_date DATE NOT NULL
+);
